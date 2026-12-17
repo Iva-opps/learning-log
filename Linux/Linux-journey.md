@@ -1,6 +1,6 @@
 # Linux History
 Date: 2026-12-16
-Source:[Linux History](https://labex.io/lesson/linux-history?learn=true)
+Source: [Linux History](https://labex.io/lesson/linux-history?learn=true)
 
 ## What it's about
 Topic about, how UNIX, GNU, and the Linux kernel contributed to modern Linux systems.
@@ -16,7 +16,7 @@ Topic about, how UNIX, GNU, and the Linux kernel contributed to modern Linux sys
 
 ### The Role of the Kernel
 - **Kernel** = core component of an operating system.
-- Acts as a **bridge* between hardware and software.
+- Acts as a *bridge* between hardware and software.
 - Manages system resources:
   - CPU
   - Memory (RAM)
@@ -29,10 +29,12 @@ Topic about, how UNIX, GNU, and the Linux kernel contributed to modern Linux sys
 ## Key points
 - Linux uses the **GPL license:** shared versions must stay free and open.
 - Writing UNIX in C it more portable. That potability helped it spread beyond its original hardware.
-- **GNU's Not Unix**:    - Started in September 1983.
-                       - Created by Richard Stallman.
-                       - Goal: 1. Created a free operating system.
-                               2. Make it UNIX-like
+- **GNU's Not Unix**: 
+ - Started in September 1983.
+ - Created by Richard Stallman.
+ - Goal:
+ 1. Created a free operating system.
+ 2. Make it UNIX-like
 - GNU's own kernel **(GNU Hurd)** was not ready for general use when Linux became available.
  
 
