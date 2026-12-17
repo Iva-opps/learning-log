@@ -9,8 +9,9 @@ Source: [Getting stated with Linux](https://labex.io/labs/linux-getting-started-
 | Command     | What it does                           | Example                    |
 |-------------|----------------------------------------|----------------------------|
 |**date**     | display the current date and time      |`Thu Dec 17 17:52:00 CET 2026` |
-|**date +%F** | date format YYYY-MM-DD                 |   `2026-12-17`                     |
-|**cal**      | display the current month as a calendar| `cal `                             |
+|**date +%F** | date format YYYY-MM-DD                 |   `2026-12-17`                |
+|**cal**      | display the current month as a calendar| `cal `                        |
+
 Example output:
 ```text
    December 2026
@@ -21,10 +22,13 @@ Su Mo Tu We Th Fr Sa
 20 21 22 23 24 25 26
 27 28 29 30 31
 ```
+--------------|---------------------------------------------------------------------|-----------------------|
 |**expr**     | Evaluates simple expressions and performs basic calculations        | `expr 5 + 3 -> 8`     |
 
 ### ASCII Art
+|-------------|--------------------------------------------------------------------------------------------|---------------|
 |**figlet**   | is a Linux command-line utility that displays text as large, decorative ASCII art letters. | `figlet "Iva"`|
+
 Example output: 
 ```
  ___            
@@ -34,7 +38,9 @@ Example output:
 |___| \_/ \__,_|
                 
 ```
+|---------------|---------------------------------|------------------------|
 |**-f slant**   | Selects the slanted font style. | `figlet -f slant "Iva"`|
+
 Example output:
 ```
     ____           
@@ -44,6 +50,7 @@ Example output:
 /___/ |___/\__,_/  
 
 ```
+|-----------|------------------------------------|----------------------|
 |**head**   | displays the first lines of a file | `head -n 3 notes.txt`|
 |**clear**   | moves the old terminal output out of view. It does not remove commands, files, or directories.  |Most terminals also support `Ctrl+L` |
  
