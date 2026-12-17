@@ -1,13 +1,11 @@
 # Linux History
-
+Date: 2026-12-16
 Source:[Linux History](https://labex.io/lesson/linux-history?learn=true)
 
 ## What it's about
-
 Topic about, how UNIX, GNU, and the Linux kernel contributed to modern Linux systems.
 
 ## How It Happened
-
 ### Timeline
 - **1969:** UNIX was created at Bell Labs.
 - **Early 1970s:** UNIX was rewritten in C, so it became more portable.
@@ -17,7 +15,6 @@ Topic about, how UNIX, GNU, and the Linux kernel contributed to modern Linux sys
 - **1992:** Linux adopts the GPL.
 
 ### The Role of the Kernel
-
 - **Kernel** = core component of an operating system.
 - Acts as a **bridge* between hardware and software.
 - Manages system resources:
