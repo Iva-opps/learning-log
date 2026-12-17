@@ -30,11 +30,11 @@ Topic about, how UNIX, GNU, and the Linux kernel contributed to modern Linux sys
 - Linux uses the **GPL license:** shared versions must stay free and open.
 - Writing UNIX in C it more portable. That potability helped it spread beyond its original hardware.
 - **GNU's Not Unix**: 
-                    - Started in September 1983.
-                    - Created by Richard Stallman.
-                    - Goal:
-                          1. Created a free operating system.
-                          2. Make it UNIX-like
+  - Started in September 1983.
+  - Created by Richard Stallman.
+  - Goal:
+    1. Created a free operating system.
+    2. Make it UNIX-like
 - GNU's own kernel **(GNU Hurd)** was not ready for general use when Linux became available.
  
 
