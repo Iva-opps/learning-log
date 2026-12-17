@@ -12,3 +12,11 @@
 - I made notes about basic Linux commands.
 - I pushed my notes to GitHub.
 - I completed Linux Fundamentals Part 1 on TryHackMe.
+
+## 2026-12-17
+- Studied Linux history, including its origins, GNU project, and the development of Linux.
+- Started learning Linux fundamentals using LabEx.
+- Completed the "Your First Linux Lab" exercise.
+- Practiced basic Linux commands, including `figlet`, `head`, and `id`.
+- Learned about user IDs (UID), group IDs (GID), and user group memberships.
+- Created and improved Linux learning notes using Markdown.
