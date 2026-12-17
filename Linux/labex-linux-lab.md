@@ -11,7 +11,7 @@ Source: [Your Frist Linux Lab](https://labex.io/labs/linux-your-first-linux-lab-
 |**id**       | is a Linux command that displays information about the current user and their group memberships.                 |   `uid=0(root) gid=0(root) groups=0(root)`                |
 |**id -un**   |  prints only your username (the name for your current UID). | `Iva ` |
 
-##Key points
+## Key points
 - Linux is case-sensitive: echo, Echo, and ECHO are all different.
 - Spaces matter. Make sure there's a space between echo and the quotation mark (").
 - The quotes tell echo precisely what string of text to repeat.
