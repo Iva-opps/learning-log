@@ -22,10 +22,12 @@ Su Mo Tu We Th Fr Sa
 20 21 22 23 24 25 26
 27 28 29 30 31
 ```
---------------|---------------------------------------------------------------------|-----------------------|
+| Command     | What it does                           | Example                    |
+|-------------|---------------------------------------------------------------------|-----------------------|
 |**expr**     | Evaluates simple expressions and performs basic calculations        | `expr 5 + 3 -> 8`     |
 
 ### ASCII Art
+| Command     | What it does                           | Example                    |
 |-------------|--------------------------------------------------------------------------------------------|---------------|
 |**figlet**   | is a Linux command-line utility that displays text as large, decorative ASCII art letters. | `figlet "Iva"`|
 
@@ -38,6 +40,7 @@ Example output:
 |___| \_/ \__,_|
                 
 ```
+| Command     | What it does                           | Example                    |
 |---------------|---------------------------------|------------------------|
 |**-f slant**   | Selects the slanted font style. | `figlet -f slant "Iva"`|
 
@@ -50,6 +53,7 @@ Example output:
 /___/ |___/\__,_/  
 
 ```
+| Command     | What it does                           | Example                    |
 |-----------|------------------------------------|----------------------|
 |**head**   | displays the first lines of a file | `head -n 3 notes.txt`|
 |**clear**   | moves the old terminal output out of view. It does not remove commands, files, or directories.  |Most terminals also support `Ctrl+L` |
