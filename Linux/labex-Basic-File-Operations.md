@@ -1,6 +1,6 @@
 # Basic Files Operations
 Date: 2026-12-18
-Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operations-270248?course>
+Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operations-270248?course)
 
 ## About this Resource
 
