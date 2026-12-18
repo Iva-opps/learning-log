@@ -8,7 +8,7 @@ Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operati
 | Command     | What it does                           | Example                    |
 |-------------|----------------------------------------|----------------------------|
 |**..**       | the .. means "the directory above            |`cd ..`                     |
-|**~**        | the ~ is a shortcut for your home directory. |   `cd ~``/home/Iva      |
+|**~**        | the ~ is a shortcut for your home directory. |   `cd ~/home/Iva`      |
 |**touch**    | creates an empty file or updates an existing file's timestamp without changing its content | `touch file1.txt `                        |
 |**echo "Hello, Linux" > file2.txt** |**echo** is a command that prints text. The **>** symbol redirects the output of **echo** into a file named **file2.txt.** If the file doesn't exist, it's created. If it does exist, its content is replaced. |                     |
 |**mkdir**    | *(short for "make directory")* creates a new directory named testdir |`mkdir testdir` |
@@ -30,4 +30,4 @@ Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operati
 - Nothing for now, everything is clear.
 
 ## Next step
-- Next room in LabEx
+- Continue learning basic file operations and practise them in a LabEx virtual machine using VirtualBox. (limited terminal usage)
