@@ -30,4 +30,4 @@ Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operati
 - Nothing for now, everything is clear.
 
 ## Next step
-- Continue learning basic file operations and practise them in a LabEx virtual machine using VirtualBox. (limited terminal usage)
+- Continue learning Linux with LabEx (next lesson: 'Files and Directories')
