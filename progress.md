@@ -20,3 +20,12 @@
 - Practiced basic Linux commands, including `figlet`, `head`, and `id`.
 - Learned about user IDs (UID), group IDs (GID), and user group memberships.
 - Created and improved Linux learning notes using Markdown.
+
+## 2026-12-22
+- Continued learning Linux with LabEx.
+- Practised basic file operations, including copying and moving files and directories.
+- Practised navigating directories and working with file contents.
+- Explored commands such as `cat` and `diff`.
+- Completed several practical LabEx exercises.
+- Created notes on file contents and comparing files.
+- Improved the structure and formatting of Linux notes.
