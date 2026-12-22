@@ -2,8 +2,6 @@
 Date: 2026-12-18
 Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operations-270248?course)
 
-## About this Resource
-
 ## Commands
 | Command     | What it does                           | Example                    |
 |-------------|----------------------------------------|----------------------------|
@@ -22,12 +20,6 @@ Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operati
 |**rm**       | remove files. |`rm original_file.txt` |
 |**rm -i**    | *(interactive)* – Asks for confirmation before deleting each file. | |
 
-
-## What I learned
-- Today I learned basic Linux file operations and practiced using commands to navigate and manage files and directories.
-
-## Still unclear
-- Nothing for now, everything is clear.
 
 ## Next step
 - Continue learning Linux with LabEx (next lesson: 'Files and Directories')
