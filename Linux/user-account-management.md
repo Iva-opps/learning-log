@@ -12,7 +12,7 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 ## Creating a New User
 
-`sudo useradd joker``
+`sudo useradd joker`
 
 - `sudo`: runs the command as root (may ask for a password)
 - `useradd`: changes ownership
@@ -116,10 +116,10 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 `sudo usermod -aG sudo joker`
 
--`usermod`:modify user accounts
--`-aG`:means *"append to Group"* add to a group without removing from other groups
+- `usermod`:modify user accounts
+- `-aG`:means *"append to Group"* add to a group without removing from other groups
 - `sudo`:is the group we're adding the user to
--`joker`:is the user we're modifying
+- `joker`:is the user we're modifying
 
 ## Locking and Unlocking User Accounts
 
@@ -133,16 +133,17 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 `sudo passwd -u joker`
 
--`-u`:option unlocks the password
+- `-u`:option unlocks the password
 
 ## Deleting a User
 
 `sudo userdel -r bob`
 
--`userdel`:deletes user accounts
--`-r`:the option removes the user's home dirctory and mail spool
+- `userdel`:deletes user accounts
+- `-r`:the option removes the user's home dirctory and mail spool
 
 ### Verify that the user has been deleted
 ```sudo grep -w 'bob' /etc/passwd
+```
 sudo ls -ld /home/bob
 ``` 
