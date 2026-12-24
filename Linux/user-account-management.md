@@ -12,8 +12,7 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 ## Creating a New User
 
-```sudo useradd joker
-```
+`sudo useradd joker``
 
 - `sudo`: runs the command as root (may ask for a password)
 - `useradd`: changes ownership
@@ -23,15 +22,14 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 ### Verify the user
 
-```sudo grep -w 'joker' /etc/passwd
-```
+`sudo grep -w 'joker' /etc/passwd`
 
 - `/etc/passwd`: Each line represents one user account, with different pieces of information seperated by colons.
 
 **Output**
 
-```joker:x:5001:5001::/home/joker:/bin/sh
-```
+`joker:x:5001:5001::/home/joker:/bin/sh`
+
 - Username:`joker`
 - Password:`x` *(the actual password is storred secuerly elsewhere)*
 - User ID:`5001`
@@ -41,8 +39,7 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 ## Creating a User with a Home Directory
 
-```sudo useradd -m bob
-```
+`sudo useradd -m bob`
 
 - `m`:tells the system to create a home directory for the user.
 *A home directory is like a personal folder where a user can store their files and settings.*
@@ -50,12 +47,11 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 ### Verify a Home Directory was created
 
-```sudo ls -ld /home/bob
-```
+`sudo ls -ld /home/bob`
 
 **output**
-```drwxr-x--- 2 bob bob 57 Jan 19 13:33 /home/bob
-```
+
+`drwxr-x--- 2 bob bob 57 Jan 19 13:33 /home/bob`
 
 - `d`:at the start means it's a directory
 - `rwxr-x---`:shows who can read, write, or execute in this directory
@@ -67,8 +63,7 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 ## Modifying User Properties
 
-```sudo usermod -d /home/wayne joker
-```
+`sudo usermod -d /home/wayne joker`
 
 - `usermod`:modify user account settings
 - `-d /home/wayne`:specifes the new home directory
@@ -76,16 +71,14 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 ### Verify the change
 
-```sudo grep -w 'joker' /etc/passwd
-```
+`sudo grep -w 'joker' /etc/passwd`
 
 - `-w`:is used to match the whole word
 - `grep`:search for th word in the file.
 
 ## Changing User Shell
 
-```sudo usermod -s /bin/bash joker
-```
+`sudo usermod -s /bin/bash joker`
 
 - `/bin/bash`:at the end of joker's entry. *This means bash is now joker's default shell*
 
@@ -121,8 +114,7 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 ## Adding a User to a Group
 
-```sudo usermod -aG sudo joker
-```
+`sudo usermod -aG sudo joker`
 
 -`usermod`:modify user accounts
 -`-aG`:means *"append to Group"* add to a group without removing from other groups
@@ -133,22 +125,19 @@ Source: [User Account Management](https://labex.io/labs/linux-user-account-manag
 
 **lock**
 
-```sudo passwd -l joker
-```
+`sudo passwd -l joker`
 
 -`-l`:the option lock the password
 
 **unlock**
 
-```sudo passwd -u joker
-```
+`sudo passwd -u joker`
 
 -`-u`:option unlocks the password
 
 ## Deleting a User
 
-```sudo userdel -r bob
-```
+`sudo userdel -r bob`
 
 -`userdel`:deletes user accounts
 -`-r`:the option removes the user's home dirctory and mail spool
