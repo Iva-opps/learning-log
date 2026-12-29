@@ -33,5 +33,3 @@ id
 | `gid` | ID of the user's primary group |
 | `groups` | groups the user belongs to |
 
-## Next step
-- "Display User and Group Information" LabEx
