@@ -58,11 +58,3 @@ Example output:
 |**head**   | displays the first lines of a file | `head -n 3 notes.txt`|
 |**clear**   | moves the old terminal output out of view. It does not remove commands, files, or directories.  |Most terminals also support `Ctrl+L` |
  
-## What I learned
-- Today I learned new command
-
-## Still unclear
-- Nothing for now, everything is clear.
-
-## Next step
-- "You frist Linux Lab" LabEx
