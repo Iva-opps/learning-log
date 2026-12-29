@@ -20,6 +20,3 @@ Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operati
 |**rm**       | remove files. |`rm original_file.txt` |
 |**rm -i**    | *(interactive)* – Asks for confirmation before deleting each file. | |
 
-
-## Next step
-- Continue learning Linux with LabEx (next lesson: 'Files and Directories')
