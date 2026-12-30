@@ -1,8 +1,8 @@
-# Linux Day 1: The Lay of the Land
+#The Lay of the Land
 
 Date:2026-12-29
 Source:[LabEx: The Lay of the Land](https://labex.io/labs/linux-day-1-the-lay-of-the-land-596200?course=become-a-junior-system-administrator)
-About:Basic commands for checking who you are, what system you're on, and how it's performing.
+About: Basic commands for checking who you are, what system you're on, and how it's performing.
 
 ## System and user commands
 
