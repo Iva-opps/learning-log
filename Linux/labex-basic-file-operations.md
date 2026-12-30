@@ -2,21 +2,65 @@
 Date: 2026-12-18
 Source: [Baisc Files Operations](https://labex.io/labs/linux-basic-files-operations-270248?course)
 
-## Commands
-| Command     | What it does                           | Example                    |
-|-------------|----------------------------------------|----------------------------|
-|**..**       | the .. means "the directory above            |`cd ..`                     |
-|**~**        | the ~ is a shortcut for your home directory. |   `cd ~/home/Iva`      |
-|**touch**    | creates an empty file or updates an existing file's timestamp without changing its content | `touch file1.txt `                        |
-|**echo "Hello, Linux" > file2.txt** |**echo** is a command that prints text. The **>** symbol redirects the output of **echo** into a file named **file2.txt.** If the file doesn't exist, it's created. If it does exist, its content is replaced. |                     |
-|**mkdir**    | *(short for "make directory")* creates a new directory named testdir |`mkdir testdir` |
-|**ls -l**       | displays files and directories in long format with detailed information. | |
-|**ls -a**       | displays all files and directories, including hidden ones. | |
-|**ls -la**      | this combines the long format **(-l)** with showing all files **(-a)**. | |
-|**ls -l testdir** | lists the contents of the testdir directory in long format, showing detailed information.  |
-|**cp**  | copies files or directories from one location to another. |`cp file1.txt file1_copy.txt` |
-|** -r** | *(recursive)* – Copies directories and their contents, including subdirectories and files. |`cp -r folder1 folder2` |
-|**mv** | (move) – Moves files or directories from one location to another. It can also rename files and directories. |`mv file1.txt newname.txt` |
-|**rm**       | remove files. |`rm original_file.txt` |
-|**rm -i**    | *(interactive)* – Asks for confirmation before deleting each file. | |
+## Paths and navigation
 
+| Symbol / command | What it does | Example |
+| --- | --- | --- |
+| `.` | current directory | `mv ../file.txt .` |
+| `..` | the directory one level up | `cd ..` |
+| `~` | your home directory | `cd ~/project` |
+| `pwd` | shows where you are | `pwd` |
+| `cd` | changes directory | `cd project/logs` |
+
+## Listing
+
+| Command | What it does |
+| --- | --- |
+| `ls -l` | detailed list |
+| `ls -a` | includes hidden files |
+| `ls -la` | details and hidden files |
+| `ls -l testdir` | contents of the `testdir` directory |
+
+## Creating
+
+| Command | What it does |
+| --- | --- |
+| `mkdir testdir` | creates a directory |
+| `touch file1.txt` | creates an empty file or updates its timestamp |
+| `echo "Hello, Linux" > file2.txt` | writes text to a file (**overwrites** its content) |
+| `echo "Second line" >> file2.txt` | appends text to the end |
+
+## Copying
+
+| Command | What it does |
+| --- | --- |
+| `cp file1.txt file1_copy.txt` | copies a file |
+| `cp -r folder1 folder2` | copies a directory with its contents |
+
+## Moving and renaming
+
+| Command | What it does |
+| --- | --- |
+| `mv file1.txt newname.txt` | renames |
+| `mv file1.txt testdir/` | moves into a directory |
+| `mv photos archive/2026/summer/` | moves a directory deeper |
+| `mv -i a.txt b.txt` | asks before overwriting |
+
+## Deleting
+
+Files deleted this way **do not go to the trash**.
+
+| Command | What it does |
+| --- | --- |
+| `rm original_file.txt` | deletes a file |
+| `rm -i file.txt` | asks before deleting |
+| `rm -r testdir` | deletes a directory with its contents |
+| `rm -rf testdir` | same, without prompts |
+
+## Archives
+
+| Command | What it does |
+| --- | --- |
+| `tar -czf old_logs.tar.gz *2023*.log` | creates a compressed archive |
+| `tar -tzf old_logs.tar.gz` | lists its contents |
+| `tar -xzf old_logs.tar.gz` | extracts it |
