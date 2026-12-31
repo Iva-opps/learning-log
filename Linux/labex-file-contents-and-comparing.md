@@ -1,23 +1,41 @@
 # File Contents and Comparing
+
 Date: 2026-12-22
-Source: [Files Contents and Comparing](https://labex.io/labs/linux-file-contents-and-comparing-270251?course=quick-start-with-linux&skilltree=linux)
+Source: [LabEx: File Contents and Comparing](https://labex.io/labs/linux-file-contents-and-comparing-270251?course=quick-start-with-linux&skilltree=linux)
 
 ## About this Resource
-- Working with file contents involves viewing, reading, and comparing files to identify differences, check information, and understand their structure.
 
-## Commands
-| Command     | What it does                           | Example                    |
-|-------------|----------------------------------------|----------------------------|
-|**cat**      | displays the contents of a file in the terminal. |`cat file.txt` |
-|**-n**      | the **-n** here is called an option or a flag. It tells cat to number all output lines.  |`cat -n file.txt`  |
-|**head**    | displays the beginning of a file. BY default, it shows the first 10 lines |`head file.txt`|
-|**head -n1**  | shows the chosen number of lines from the start of a file.| |`head -n 3 file.txt` |
-|**head -c1**     | show the chosen number of bytes from the start of a file. |`head -c 5 file.txt` |
-|**diff**     | tells to compare the contents of file1 and file2. The command showing us that the content of line 1 is different betwween the two files. To make file1 match file2, that line "this is file1" would need to be replaced with "this is file2" |`diff file1 file21`| 
-|**diff  -r**      | is an option tells diff to recursively compare subdirectoies as well. ~/Desktop and ~/Code are the paths to the two directories we're comparing.|`diff -r ~/Desktop ~/Code` |
-|**tail** | displays the last 10 lines of a file by default. |`tail notes.tx`t|
-|**tail -n5** | displays the last 5 lines of file | `tail -n5 notes.txt`|
+- Viewing and comparing files to check information, spot differences and understand their structure.
 
-## Next step
-- Next lesson: 'The Manuscript Mystery'
+## Viewing files
 
+| Command | What it does | Example |
+|---|---|---|
+| `cat` | Displays the whole file in the terminal | `cat file.txt` |
+| `cat -n` | Displays the file with numbered lines (`-n` is an option, also called a flag) | `cat -n file.txt` |
+| `head` | Displays the first 10 lines by default | `head file.txt` |
+| `head -n` | Displays the chosen number of lines from the start | `head -n 3 file.txt` |
+| `head -c` | Displays the chosen number of bytes from the start | `head -c 5 file.txt` |
+| `tail` | Displays the last 10 lines by default | `tail notes.txt` |
+| `tail -n` | Displays the chosen number of lines from the end | `tail -n 5 notes.txt` |
+
+## Comparing files and directories
+
+| Command | What it does | Example |
+|---|---|---|
+| `diff` | Compares two files and shows the differences | `diff file1 file2` |
+| `diff -r` | Compares two directories, including their subdirectories | `diff -r ~/Desktop ~/Code` |
+
+### Reading the `diff` output
+
+If line 1 is different, the output looks like this:
+
+```
+1c1
+< this is file1
+---
+> this is file2
+```
+
+- `1c1`: line 1 of the first file must be changed to match line 1 of the second file.
+- `<` marks a line from the first file, `>` a line from the second file.
