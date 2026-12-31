@@ -1,6 +1,36 @@
-# Notes: Log Analysis and File Comparison in Linux
+# Log Analysis and File Comparison in Linux
 
-## Task 1: Compare the staging and production configuration
+## Task 1: Errors in the application log
+
+Find the lines containing `ERROR` and save them to `error_report.txt`.
+
+```bash
+grep "ERROR" ~/project/logs/app.log > ~/project/error_report.txt
+```
+
+## Task 2: Kernel messages
+
+Find the lines containing `fail` or `error` (case-insensitive) and save them to `boot_issues.txt`.
+
+```bash
+sudo dmesg | grep -iE "fail|error" > ~/project/boot_issues.txt
+```
+
+- `-i` ignores letter case.
+- `-E` lets you use `|` in the pattern. Here, inside the quotes, `|` really does mean "or".
+- The `|` after `dmesg` is a pipe.
+
+## Task 3: Web server configuration
+
+Find the `worker_processes` line and append it to `error_report.txt`.
+
+```bash
+grep "worker_processes" ~/project/config/nginx.conf >> ~/project/error_report.txt
+```
+
+`>>` appends to the end of the file. A single `>` would erase the results from Task 3.
+
+## Task 4: Compare the staging and production configuration
 
 Goal: compare the two `app.conf` files with `diff` and save the differences to `~/project/config_diff.txt`.
 
@@ -11,7 +41,7 @@ cat ~/project/config_diff.txt
 
 The first file is staging and the second is production. The `>` sign saves the output to a file and overwrites its previous content.
 
-## Task 2: Find files that exist only on the staging server
+## Task 5: Find files that exist only on the staging server
 
 Goal: compare `server1_files` (staging) with `server2_files` (production) and save the complete output to `missing_files.txt`.
 
@@ -107,3 +137,15 @@ sudo dmesg | grep -i "error"
 - Use `grep` to search for text in logs.
 - Use `dmesg` to check kernel and hardware problems.
 - After saving output, check the file with `cat` or `less`.
+
+## Don't confuse `>`, `|` and `||`
+
+`>` sends a command's output **to a file**, not the command itself. `|` (a pipe) passes the output **to the next command** and does not mean "or". "Or" is two bars, `||`.
+
+```bash
+diff a.txt b.txt > result.txt
+sudo dmesg | grep -i "error"
+cd project || echo "No such directory"
+```
+
+In the last line, `echo` runs only if `cd` fails.
