@@ -5,19 +5,19 @@ My personal notes from learning Linux, including basic commands, file management
 ## Table of Contents
 
 ### 1. Linux Fundamentals
-- [Linux Journey](Linux-journey.md)
-- [Linux Commands](linux-commands.md)
+- [Linux Journey](https://github.com/Iva-opps/learning-log/blob/main/Linux/linux-journey.md)
+- [Linux Commands](https://github.com/Iva-opps/learning-log/blob/main/Linux/linux-commands.md)
 
 ### 2. File Management
-- [Basic File Operations](basic-file-operations.md)
-- [File Contents and Comparing](file-contents-and-comparing.md)
+- [Basic File Operations](https://github.com/Iva-opps/learning-log/blob/main/Linux/basic-file-operations.md)
+- [File Contents and Comparing](https://github.com/Iva-opps/learning-log/blob/main/Linux/file-contents-and-comparing.md)
 
 ### 3. File Permissions
-- [Permissions of Files](permissions-of-files.md)
+- [Permissions of Files](https://github.com/Iva-opps/learning-log/blob/main/Linux/permissions-of-files.md)
 
 ### 4. System Administration
-- [User Account Management](user-account-management.md)
-- [Users, System and Files](users-system-and-files.md)
+- [User Account Management](https://github.com/Iva-opps/learning-log/blob/main/Linux/user-account-management.md)
+- [Users, System and Files](https://github.com/Iva-opps/learning-log/blob/main/Linux/users-system-and-files.md)
 
 ### 5. Log Analysis and Troubleshooting
-- [Log Analysis and File Comparison](log-analysis-and-file-comparison.md)
+- [Log Analysis and File Comparison](https://github.com/Iva-opps/learning-log/blob/main/Linux/log-analysis-and-file-comparison.md)
