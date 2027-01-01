@@ -29,3 +29,11 @@
 - Completed several practical LabEx exercises.
 - Created notes on file contents and comparing files.
 - Improved the structure and formatting of Linux notes.
+
+## 2027-01-01
+- Continued learning Linux with LabEx.
+- Practised comparing configuration files and directories with `diff`.
+- Practised searching log files for errors with `grep`.
+- Explored kernel and hardware messages with `dmesg`.
+- Practised using pipes and output redirection.
+- Created notes on log analysis and file comparison.
