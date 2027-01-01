@@ -8,9 +8,9 @@ Source: [Getting stated with Linux](https://labex.io/labs/linux-getting-started-
 ## Commands
 | Command     | What it does                           | Example                    |
 |-------------|----------------------------------------|----------------------------|
-|**date**     | display the current date and time      |`Thu Dec 17 17:52:00 CET 2026` |
-|**date +%F** | date format YYYY-MM-DD                 |   `2026-12-17`                |
-|**cal**      | display the current month as a calendar| `cal `                        |
+| `date`   | display the current date and time      |`Thu Dec 17 17:52:00 CET 2026` |
+| `date +%F` | date format YYYY-MM-DD                 |   `2026-12-17`                |
+| `cal`      | display the current month as a calendar| `cal `                        |
 
 Example output:
 ```text
@@ -24,12 +24,12 @@ Su Mo Tu We Th Fr Sa
 ```
 | Command     | What it does                           | Example                    |
 |-------------|---------------------------------------------------------------------|-----------------------|
-|**expr**     | Evaluates simple expressions and performs basic calculations        | `expr 5 + 3 -> 8`     |
+| `expr`     | Evaluates simple expressions and performs basic calculations        | `expr 5 + 3 -> 8`     |
 
 ### ASCII Art
 | Command     | What it does                           | Example                    |
 |-------------|--------------------------------------------------------------------------------------------|---------------|
-|**figlet**   | is a Linux command-line utility that displays text as large, decorative ASCII art letters. | `figlet "Iva"`|
+| `figlet`   | is a Linux command-line utility that displays text as large, decorative ASCII art letters. | `figlet "Iva"`|
 
 Example output: 
 ```
@@ -42,7 +42,7 @@ Example output:
 ```
 | Command     | What it does                           | Example                    |
 |---------------|---------------------------------|------------------------|
-|**-f slant**   | Selects the slanted font style. | `figlet -f slant "Iva"`|
+| `-f slant`   | Selects the slanted font style. | `figlet -f slant "Iva"`|
 
 Example output:
 ```
@@ -55,6 +55,6 @@ Example output:
 ```
 | Command     | What it does                           | Example                    |
 |-----------|------------------------------------|----------------------|
-|**head**   | displays the first lines of a file | `head -n 3 notes.txt`|
-|**clear**   | moves the old terminal output out of view. It does not remove commands, files, or directories.  |Most terminals also support `Ctrl+L` |
+| `head`   | displays the first lines of a file | `head -n 3 notes.txt`|
+| `clear`   | moves the old terminal output out of view. It does not remove commands, files, or directories.  |Most terminals also support `Ctrl+L` |
  
