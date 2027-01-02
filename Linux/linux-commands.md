@@ -1,18 +1,17 @@
-# Getting started with Linux
+# Date, Calendar and Simple Terminal Tools
 Date: 2026-12-17
-Source: [Getting stated with Linux](https://labex.io/labs/linux-getting-started-with-linux-446315)
+Source: [Getting Started with Linux](https://labex.io/labs/linux-getting-started-with-linux-446315)
 
-## About this Resource
-- Since I don't have TryHackMe Premium, I found an alternative platform to continue learning Linux Fundamentals and practice Linux commands. 
+## Date, calendar and calculations
 
-## Commands
-| Command     | What it does                           | Example                    |
-|-------------|----------------------------------------|----------------------------|
-| `date`   | display the current date and time      |`Thu Dec 17 17:52:00 CET 2026` |
-| `date +%F` | date format YYYY-MM-DD                 |   `2026-12-17`                |
-| `cal`      | display the current month as a calendar| `cal `                        |
+| Command | What it does | Example |
+| --- | --- | --- |
+| `date` | displays the current date and time | `date` |
+| `date +%F` | displays the date as YYYY-MM-DD | `date +%F` |
+| `cal` | displays the current month as a calendar | `cal` |
+| `expr` | performs simple integer calculations | `expr 5 + 3` (output: `8`) |
 
-Example output:
+Example output of `cal`:
 ```text
    December 2026
 Su Mo Tu We Th Fr Sa
@@ -22,39 +21,29 @@ Su Mo Tu We Th Fr Sa
 20 21 22 23 24 25 26
 27 28 29 30 31
 ```
-| Command     | What it does                           | Example                    |
-|-------------|---------------------------------------------------------------------|-----------------------|
-| `expr`     | Evaluates simple expressions and performs basic calculations        | `expr 5 + 3 -> 8`     |
 
-### ASCII Art
-| Command     | What it does                           | Example                    |
-|-------------|--------------------------------------------------------------------------------------------|---------------|
-| `figlet`   | is a Linux command-line utility that displays text as large, decorative ASCII art letters. | `figlet "Iva"`|
+## ASCII art
 
-Example output: 
-```
+ASCII (American Standard Code for Information Interchange) assigns numbers to characters. ASCII art is made of text characters.
+
+| Command | What it does | Example |
+| --- | --- | --- |
+| `figlet` | displays text as large ASCII art letters | `figlet "Iva"` |
+| `figlet -f slant` | uses the slanted font | `figlet -f slant "Iva"` |
+
+Example output of `figlet "Iva"`:
+```text
  ___            
 |_ _|_   ____ _ 
  | |\ \ / / _` |
  | | \ V / (_| |
 |___| \_/ \__,_|
-                
 ```
-| Command     | What it does                           | Example                    |
-|---------------|---------------------------------|------------------------|
-| `-f slant`   | Selects the slanted font style. | `figlet -f slant "Iva"`|
 
-Example output:
-```
-    ____           
-   /  _/   ______ _
-   / /| | / / __ `/
- _/ / | |/ / /_/ / 
-/___/ |___/\__,_/  
+## Files and screen
 
-```
-| Command     | What it does                           | Example                    |
-|-----------|------------------------------------|----------------------|
-| `head`   | displays the first lines of a file | `head -n 3 notes.txt`|
-| `clear`   | moves the old terminal output out of view. It does not remove commands, files, or directories.  |Most terminals also support `Ctrl+L` |
+| Command | What it does | Example |
+| --- | --- | --- |
+| `head` | displays the first lines of a file | `head -n 3 notes.txt` |
+| `clear` | clears the visible screen without deleting files or history (`Ctrl+L` does the same in most terminals) | `clear` |
  
