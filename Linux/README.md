@@ -6,7 +6,7 @@ My personal notes from learning Linux, including basic commands, file management
 
 ### 1. Linux Fundamentals
 - [Linux Journey](https://github.com/Iva-opps/learning-log/blob/main/Linux/linux-journey.md)
-- [Linux Commands](https://github.com/Iva-opps/learning-log/blob/main/Linux/linux-commands.md)
+- [Date, Calendar and Simple Terminal Tools](https://github.com/Iva-opps/learning-log/blob/main/Linux/date-calendar-and-simple-terminal-tools.md)
 - [Shell basics and getting help](https://github.com/Iva-opps/learning-log/blob/main/Linux/shell-basics-and-getting-help.md)
 
 ### 2. File Management
